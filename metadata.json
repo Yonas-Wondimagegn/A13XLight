@@ -1,0 +1,7 @@
+{
+  "uuid": "alexlight@alex",
+  "name": "AlexLight",
+  "description": "My own launcher",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.alexlight"
+}

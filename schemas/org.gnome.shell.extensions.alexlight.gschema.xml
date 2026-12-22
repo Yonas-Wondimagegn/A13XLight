@@ -1,0 +1,8 @@
+<schemalist>
+  <schema id="org.gnome.shell.extensions.alexlight" path="/org/gnome/shell/extensions/alexlight/">
+    <key name="toggle" type="as">
+      <default>['&lt;Control&gt;space']</default>
+      <summary>Open AlexLight</summary>
+    </key>
+  </schema>
+</schemalist>

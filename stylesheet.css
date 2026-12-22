@@ -1,0 +1,4 @@
+.al-box { background-color: rgba(22, 22, 30, 0.92); border: 1px solid rgba(255,255,255,0.14); border-radius: 22px; padding: 10px; }
+.al-entry { background-color: transparent; border: none; box-shadow: none; color: white; font-size: 22px; padding: 10px 14px; }
+.al-row { padding: 8px 12px; spacing: 12px; border-radius: 12px; color: white; font-size: 15px; }
+.al-selected { background-color: rgba(255,255,255,0.14); }
